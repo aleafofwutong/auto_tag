@@ -1,0 +1,7 @@
+path: ./dataset
+train: images/train
+val: images/val
+test: images/test
+
+nc: 63  # 类别数量
+names: ['0tr','1tr','2tr','3tr','4tr','5tr','6tr','7tr','8tr','9tr','10tr','11tr','12tr','13tr','14tr','15tr','1fr','2fr','3fr','4fr','5fr','6fr','7fr','8fr','9fr','10fr','11fr','12fr','13fr','14fr','15fr','0tb','1tb','2tb','3tb','4tb','5tb','6tb','7tb','8tb','9tb','10tb','11tb','12tb','13tb','14tb','15tb','1fb','2fb','3fb','4fb','5fb','6fb','7fb','8fb','9fb','10fb','11fb','12fb','13fb','14fb','15fb','firebox']
