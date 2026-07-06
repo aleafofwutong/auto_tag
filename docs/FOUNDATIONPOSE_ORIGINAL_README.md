@@ -76,7 +76,7 @@ year          = {2023},
 
 If it's the first time you launch the container, you need to build extensions. Run this command *inside* the Docker container.
 ```
-bash build_all.sh
+bash build_extensions_docker.sh
 ```
 
 Later you can execute into the container without re-build.
@@ -133,12 +133,12 @@ python -m pip install --quiet --no-cache-dir kaolin==0.15.0 \
 python -m pip install --quiet --no-index --no-cache-dir pytorch3d \
   -f https://dl.fbaipublicfiles.com/pytorch3d/packaging/wheels/py39_cu118_pyt200/download.html
 
-# Build local extensions. Local conda installs should use build_all_conda.sh.
+# Build local extensions. Local conda installs should use build_extensions_conda.sh.
 CMAKE_PREFIX_PATH="$CONDA_PREFIX/lib/python3.9/site-packages/pybind11/share/cmake/pybind11:$CONDA_PREFIX:${CMAKE_PREFIX_PATH:-}" \
-  bash build_all_conda.sh
+  bash build_extensions_conda.sh
 ```
 
-Note: `build_all.sh` is for the Docker image and assumes Kaolin source exists at `/kaolin`. For local conda installs, use `build_all_conda.sh` or the `install_foundationpose_conda.sh` helper script.
+Note: `build_extensions_docker.sh` is for the Docker image and assumes Kaolin source exists at `/kaolin`. For local conda installs, use `build_extensions_conda.sh` or the `install_foundationpose_conda.sh` helper script.
 
 If installation fails with `ModuleNotFoundError: No module named 'pkg_resources'` while building `visdom`, activate the conda environment and run:
 

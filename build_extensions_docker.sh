@@ -1,3 +1,6 @@
+# Docker-only build helper.
+# Local Conda installs should use build_extensions_conda.sh instead; this script may assume /kaolin exists in the container.
+
 DIR=$(pwd)
 
 cd $DIR/mycpp/ && mkdir -p build && cd build && cmake .. -DPYTHON_EXECUTABLE=$(which python) && make -j11

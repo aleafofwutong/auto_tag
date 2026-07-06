@@ -221,7 +221,7 @@ def main():
     if should_draw_mask:
         mask_cmd = [
             sys.executable,
-            PROJECT_ROOT / "第一帧图像处理.py",
+            PROJECT_ROOT / "kfs_draw_first_frame_mask.py",
             "--dataset-dir",
             dataset_dir,
             "--frame-id",
@@ -255,7 +255,7 @@ def main():
 
     label_cmd = [
         sys.executable,
-        PROJECT_ROOT / "mesh_to_polygon.py",
+        PROJECT_ROOT / "kfs_generate_yolo_seg_labels.py",
         "--mesh-file",
         mesh_file,
         "--dataset-dir",

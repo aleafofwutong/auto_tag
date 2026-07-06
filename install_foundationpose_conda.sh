@@ -78,8 +78,8 @@ fi
 
 export CMAKE_PREFIX_PATH="${PYBIND11_CMAKE_DIR}:${CONDA_PREFIX}:${CMAKE_PREFIX_PATH:-}"
 
-log "Building local C++/CUDA extensions with build_all_conda.sh"
-bash build_all_conda.sh
+log "Building local C++/CUDA extensions with build_extensions_conda.sh"
+bash build_extensions_conda.sh
 
 log "Running sanity checks"
 python - <<'PY'

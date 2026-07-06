@@ -1,0 +1,29 @@
+# KFS auto-annotation example configuration.
+# Paths are relative to the repository root unless absolute.
+
+dataset:
+  dir: datasets/my_d455_dataset
+  first_frame: "000000"
+
+model:
+  mesh_file: kfs_model.obj
+
+foundationpose:
+  debug_dir: runs/my_d455_dataset/debug
+  debug_level: 1
+  est_refine_iter: 5
+  track_refine_iter: 2
+
+yolo:
+  output_dir: segmentation_dataset_delivery
+  class_id: 8
+  vis_every: 50
+
+recording:
+  width: 640
+  height: 480
+  fps: 30
+
+cleanup:
+  keep_debug: false
+  cleanup_debug: false
